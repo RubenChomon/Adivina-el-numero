@@ -1,0 +1,1 @@
+Juego en el que se debe adivinar el numero aleatorio siguiendo unas instrucciones sencillas.
